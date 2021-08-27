@@ -31,3 +31,19 @@ Advantages of gradle
     *   Daemon process – a long living process that keeps the build info in memory
 
 
+---
+Commands for gradle
+---
+
+| spec                                                 | cmd                                                                                                      |
+|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| Creating gradle project                              | gradle init                                                                                              |
+| See gradle tasks                                     | gradle tasks –all                                                                                        |
+| Execute the task in gradle                           | gradle “taskname”   (for ex: gradle firstTask / gradle fT ) ie shorthand notation for tasks in camelcase |
+| Clean                                                | Gradle clean                                                                                             |
+| Create jar                                           | Gradle jar                                                                                               |
+| Run as a CLI application                             | Gradle runs                                                                                              |
+| Force the gradle to do build,compile,run             | Gradle --rerun-tasks                                                                                     |
+| Build project                                        | Gradle build                                                                                             |
+| Do the task for a particular module in multi project | Gradle :”modulename”:clean                                                                               |
+
