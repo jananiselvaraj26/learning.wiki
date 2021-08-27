@@ -31,8 +31,3 @@ Advantages of gradle
     *   Daemon process – a long living process that keeps the build info in memory
 
 
----
-Advantages of gradle
----
-
-testcheck page
