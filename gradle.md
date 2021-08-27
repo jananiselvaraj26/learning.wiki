@@ -29,3 +29,10 @@ Advantages of gradle
     *   Incremental builds it keeps track of all the tasks that were already run for a particular build process and it only processes those files that have changed recently.
     *   Build cache  -uses build output of other builds which uses same i/p
     *   Daemon process – a long living process that keeps the build info in memory
+
+
+---
+Advantages of gradle
+---
+
+testcheck page
