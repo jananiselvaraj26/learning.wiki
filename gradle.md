@@ -46,7 +46,20 @@ Commands for gradle
 | Force the gradle to do build,compile,run             | Gradle --rerun-tasks                                                                                     |
 | Build project                                        | Gradle build                                                                                             |
 | Do the task for a particular module in multi project | Gradle :”modulename”:clean                                                                               |
+---
+Files in gradle project
+---
 
+*   build.gradle –main file where we write all dependencies and build files
+*   settings.gradle -- used to specify which projects to include in our build
+*   Gradlew - gradle wrapper will automatically install Gradle for us and then we can start using Gradle and run (used in Jenkins/ci/cd for installing specific version ex ./gradlew ft) our build and run our projects. (defined gradle version)
+*   Gradle(folder)
+    1.  Wrapper
+        1.  Gradle-wrapper.properties- provides the gradle version used in gradle project
+        2.  Gradle-wrapper.jar-
+
+*   Gradlew.bat
+*   Gradle
 
 ---
 Types of Configuration
