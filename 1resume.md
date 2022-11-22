@@ -18,5 +18,6 @@
 
 
 |Microservices application|
-1. We will have various customer category and before saving into DB we does some preprocessing of the data and be storing the details in various tables depends on category
-2.So I have designed each microservices for different categories  and different types of metrices calculations. 
+1. We does some preprocessing of the data and be storing the details in various tables depends on platforms such as Retail consumer, Corporate consumers etc. and its related fields. So For each Platform level, I wrote separate microservices.  
+2.So I have designed each microservices for different types of platforms. 
+
