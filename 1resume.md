@@ -3,7 +3,7 @@
 | point  |   | description  |
 |---|---|---|
 | Masters  |     | Hi I am Janani Selvaraj. I m going to graduate from university of central Missouri in the field of computer science.|
-| Employment  |     |  I have working experience of around 7 years in multiple companies. With the latest being Dell  |
+| Employment  |     |  I have working experience of around 7 years where I got chance to work with multiple companies. With the latest being Dell  |
 |  Dell Technologies | Role  | Senior software engineer  |
 |  |Tech Stack| Kafka, Java, Spring boot, Junit, Mockito Docker ,Kubernetes ,Jenkins ,Pivotal Cloud, MySQL|
 |  |Responsibility| 1. Developed a data ingestion application in Microservice architecture which pulls ecommerce analytical data from kafka and stores in mysql database <br/>2. Designed the Application and wrote frameworks and utill classes which is used across my organization<br> 3.Also assigned tasks to my subordinates and assisted them to deliver the output 4.Designed and developed Plug and Play templates by the user utilizing the retrieved Realtime data over the 24 hours trend with alerting capability using microservices architecture |
