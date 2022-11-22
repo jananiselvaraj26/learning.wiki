@@ -12,3 +12,11 @@
 |  |Responsibility| I have developed a product for customer relationship management systems|
 |  |Tech Stack| Apache camel ,spring ,Backbase ,REST APIS, Jenkins | 
 ||description|1. Integrated with National Citizenship service for validation <br/> 2. Developed PDF generation module for customer portfolio and the respective advices | 
+
+
+
+
+
+|Microservices application|
+1. We will have various customer category and before saving into DB we does some preprocessing of the data and be storing the details in various tables depends on category
+2.So I have designed each microservices for different categories  and different types of metrices calculations. 
