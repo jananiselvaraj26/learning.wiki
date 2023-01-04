@@ -46,5 +46,4 @@ depends_on | Will wait only when container starts does not wait until server is 
 Health check: | Test for health check and by sending curl command </br>  Example:  healthcheck:       test: ["CMD","curl","-f","http://configserver:9296/actuator/health"]       interval: 10s       timeout: 5s       retries: 5
 depends_on:<br>      configserver:         condition: service_healthy | Will wait until configserver is started and curl command from health check returns health then apigateway will start
 
-## sample[Sample](https://github.com/jananiselvaraj26/learning/tree/main#:~:text=Commit%20time-,docker%2Dcompose.yml,-docker%2Dcompose.yml)
-
+## [sample](https://github.com/jananiselvaraj26/learning/blob/main/docker-compose.yml)
