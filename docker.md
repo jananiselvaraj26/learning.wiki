@@ -47,3 +47,45 @@ Health check: | Test for health check and by sending curl command </br>  Example
 depends_on:<br>      configserver:         condition: service_healthy | Will wait until configserver is started and curl command from health check returns health then apigateway will start
 
 ## [sample](https://github.com/jananiselvaraj26/learning/blob/main/docker-compose.yml)
+
+
+## Jib maven plugin -creates docker images automatically and pushes to repo
+
+Add pom.xml plugin
+
+<plugin>
+	<groupId>com.google.cloud.tools</groupId>
+	<artifactId>jib-maven-plugin</artifactId>
+
+	<configuration>
+		<from>
+			<image>openjdk:17</image>
+		</from>
+		<to>
+			<image>registry.hub.docker.com/mymicroservices/${artifactId}</image>
+			<tags>${project.version}</tags>
+		</to>
+	</configuration>
+</plugin>
+
+
+Add .m2/setting.xml 
+
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 https://maven.apache.org/xsd/settings-1.0.0.xsd">
+       <localRepository>${user.home}/.m2/repository</localRepository>
+
+       <servers>
+        <server>
+           <id>registry.hub.docker.com</id>
+           <username>dockerusername</username>
+           <password>dockerpassword</password>
+         </server>
+        </servers>
+
+</settings>
+
+Command :
+
+Mvn clean install jib:build
+
