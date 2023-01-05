@@ -38,6 +38,31 @@ Replica | Duplicate copies of application
 Deployment | Define min number of replica,service,pod (stateless components)<br>  Stateful component -use Stateful sets
 Stateful set | Stateful components such as service registry and config server
 
+## Kubectl command
+
+Command | Description
+-- | --
+minikube status | Status of minikube
+minikube start | Start minikube
+kubectl get namespaces | List all namespaces
+kubectl get pods | List all pods
+kubectl get deployment | List all deployments
+kubectl get services | List all servcies
+Kubectl delete all —all | Delete everything inside cluster
+Kubectl get all | List all components
+Kubectl create deployment <name of the deployment> —image <docker image name> |  
+Kubectl get all -o wide | List all components with detailed info
+Kubectl describe deployment <name> | Describe all the deployments
+Kubectl logs <pod name> | Get logs for the pods
+Kubectl exec -it <pod name> — bin/sh | To go inside pod
+Kubectl edit deployment <deploymentname> | Edit some config in deployment.yaml
+Kubectl delete deployment <deploymentname> | Delete deployment (it deletes all servcies ,pods,replicasets)
+
+
+</body>
+</html>
+
+
 
 
 
