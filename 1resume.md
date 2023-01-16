@@ -21,6 +21,10 @@
 |Multi-threading |Total events for all region = 1 million/min<br> Total events for 1 region = 1million/5 => 200,000/min<br> Total events per region per sec => 3333/sec<br> Approximately 3000 ,as we had 100 pods , each pod requires to process 30 msg/sec so we have 32 threads(16 core processor) |
 |Consistent Data| Report is read by CEO, CTO, business teams across globe)|
 
+
+
+
+
 |Microservices application|
 1. We does some preprocessing of the data and be storing the details in various tables depends on platforms such as Retail consumer, Corporate consumers etc. and its related fields. So For each Platform level, I wrote separate microservices.  
 2.So I have designed each microservices for different types of platforms. 
